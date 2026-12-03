@@ -1,0 +1,326 @@
+[
+ [
+  {
+   "content": "{name}",
+   "font": "Harringtons",
+   "font_weight": 500,
+   "font_size": 130,
+   "position_x": 1163,
+   "position_y": 140,
+   "max_width": 778,
+   "align": "center",
+   "fit": true,
+   "color": "#FFFFFF",
+   "shadow": {
+    "mode": "glow",
+    "color": "#4B1D5E",
+    "opacity": 235,
+    "layers": 3,
+    "offset": [
+     4,
+     4
+    ]
+   },
+   "fallback_font": "Lobster Two",
+   "fallback_weight": 700
+  },
+  {
+   "content": "va muborak Ramazon",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 78,
+   "position_x": 1163,
+   "position_y": 308,
+   "max_width": 778,
+   "align": "center",
+   "fit": true,
+   "color": "#FFF4C8",
+   "shadow": {
+    "mode": "glow",
+    "color": "#4B1D5E",
+    "opacity": 235,
+    "layers": 3,
+    "offset": [
+     4,
+     4
+    ]
+   }
+  }
+ ],
+ [
+  {
+   "content": "Ramazon hiloli",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 96,
+   "position_y": 92,
+   "max_width": 529,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Bir kuni kechqurun *{name}* deraza oldida osmonga tikilib turardi. Ana, osmonda ingichka oy — hilol ko‘rindi! «Ona, qarang, hilol!» — dedi u quvonib. Onasi jilmaydi: «Hilol ko‘rinsa, muborak Ramazon oyi boshlanadi. Bu oyda odamlar ro‘za tutadi, ko‘p duo qiladi va bir-biriga mehribon bo‘ladi». *{name}* hilolga qarab, bu oyni eng yaxshi amallar bilan o‘tkazishni niyat qildi.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 44,
+   "position_x": 96,
+   "position_y": 190,
+   "max_width": 529,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Saharlik barakasi",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 1395,
+   "position_y": 76,
+   "max_width": 585,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Tong otmasdan oila dasturxon atrofiga yig‘ildi. Bu — saharlik. *{name}* ham uyg‘onib, xurmo yedi va sut ichdi. Payg‘ambarimiz (s.a.v.): «Saharlik qilinglar, chunki saharlikda baraka bor», — deganlar. Saharlik ro‘zadorga kun bo‘yi kuch beradi. *{name}* oilasi bilan birga duo qildi va yangi kunni xursandchilik bilan kutib oldi.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 36,
+   "position_x": 1395,
+   "position_y": 174,
+   "max_width": 585,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "*{name}* Ramazon odoblarini o‘rganmoqda: ro‘za, namoz, Qur’on va yaxshilik — savobli amallar. Yomon so‘z, janjal, yolg‘on va g‘iybatdan esa saqlanish kerak.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 30,
+   "position_x": 1083,
+   "position_y": 1299,
+   "max_width": 906,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Fitr sadaqasi",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 56,
+   "position_x": 80,
+   "position_y": 76,
+   "max_width": 409,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "*{name}* qo‘shni buvijonga sovg‘a olib bordi: un, yog‘, guruch va xurmo. «Bu sizga, buvijon!» — dedi u. Buvijon duo qildi. Hayitdan oldin oila boshlig‘i har bir oila a’zosi, hatto kichkintoylar uchun ham fitr sadaqasi beradi. Bu sadaqa muhtojlar ham hayitni xursand kutib olishi uchun beriladi.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 30,
+   "position_x": 80,
+   "position_y": 166,
+   "max_width": 409,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Sadaqa",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 1532,
+   "position_y": 84,
+   "max_width": 453,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Masjid yonida *{name}* tangasini sadaqa qutisiga soldi. Payg‘ambarimiz (s.a.v.): «Sadaqa molni kamaytirmaydi», — deganlar. Kichkina yaxshilik ham sadaqa: tabassum qilish, yo‘ldagi toshni olib qo‘yish, do‘stga yordam berish. *{name}* har kuni bitta yaxshilik qilishga ahd qildi.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 36,
+   "position_x": 1532,
+   "position_y": 182,
+   "max_width": 453,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Qur’on oyi",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 1195,
+   "position_y": 589,
+   "max_width": 762,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Ramazon — Qur’oni karim nozil bo‘lgan muborak oy. *{name}* har kuni ozgina bo‘lsa ham Qur’on bilan vaqt o‘tkazadi: harflarni o‘rganadi, qisqa suralarni yod oladi. Qur’on o‘qiganga har bir harfi uchun savob yoziladi. *{name}* odob bilan o‘tirib, kitobni rahlga qo‘ydi va «Bismillah» deb boshladi.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 42,
+   "position_x": 1195,
+   "position_y": 687,
+   "max_width": 762,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Iftorlik tayyorlash",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 1363,
+   "position_y": 477,
+   "max_width": 618,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Quyosh botishiga oz qoldi. *{name}* onasiga iftorlikka yordam bermoqda: sabzavotlarni yuvdi, dasturxonga xurmo va suv qo‘ydi. Payg‘ambarimiz (s.a.v.): «Kim ro‘zadorga iftorlik qildirsa, unga ham ro‘zadorning savobicha savob beriladi», — deganlar. Iftorlikka yordam berish ham katta savob!",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 36,
+   "position_x": 1363,
+   "position_y": 575,
+   "max_width": 618,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Qadr kechasi «ming oydan yaxshiroq» kechadir. *{name}* bu kecha Qur’on o‘qib, hammaga yaxshilik so‘rab duo qildi.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 32,
+   "position_x": 874,
+   "position_y": 705,
+   "max_width": 626,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Ramazon hayiti",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 64,
+   "position_y": 477,
+   "max_width": 473,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Ramazon tugadi — bugun bayram! *{name}* uyni yulduzchalar bilan bezamoqda. Hayit kuni ertalab hayit namozi o‘qiladi, hamma bir-birini «Hayitingiz muborak!» deb tabriklaydi, qarindoshlar ziyorat qilinadi, bolalarga hayitlik beriladi. *{name}* Ramazonda o‘rgangan yaxshi odatlarini davom ettirishga va’da berdi.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 34,
+   "position_x": 64,
+   "position_y": 575,
+   "max_width": 473,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ]
+]

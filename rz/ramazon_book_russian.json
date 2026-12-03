@@ -1,0 +1,326 @@
+[
+ [
+  {
+   "content": "{name}",
+   "font": "Harringtons",
+   "font_weight": 500,
+   "font_size": 130,
+   "position_x": 1163,
+   "position_y": 140,
+   "max_width": 778,
+   "align": "center",
+   "fit": true,
+   "color": "#FFFFFF",
+   "shadow": {
+    "mode": "glow",
+    "color": "#4B1D5E",
+    "opacity": 235,
+    "layers": 3,
+    "offset": [
+     4,
+     4
+    ]
+   },
+   "fallback_font": "Lobster Two",
+   "fallback_weight": 700
+  },
+  {
+   "content": "и священный Рамадан",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 78,
+   "position_x": 1163,
+   "position_y": 308,
+   "max_width": 778,
+   "align": "center",
+   "fit": true,
+   "color": "#FFF4C8",
+   "shadow": {
+    "mode": "glow",
+    "color": "#4B1D5E",
+    "opacity": 235,
+    "layers": 3,
+    "offset": [
+     4,
+     4
+    ]
+   }
+  }
+ ],
+ [
+  {
+   "content": "Месяц Рамадан",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 96,
+   "position_y": 92,
+   "max_width": 529,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Однажды вечером *{name}* смотрит в окно на небо. Вот он — тонкий молодой месяц, хиляль! «Мама, смотри, месяц!» — радостно говорит *{name}*. Мама улыбается: «Когда виден хиляль, начинается благословенный месяц Рамадан. В этот месяц люди держат пост, много молятся и становятся добрее друг к другу». *{name}* обещает провести этот месяц с добрыми делами.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 40,
+   "position_x": 96,
+   "position_y": 190,
+   "max_width": 529,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Благословенный сухур",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 1395,
+   "position_y": 76,
+   "max_width": 585,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Ещё до рассвета вся семья собирается за столом. Это сухур — утренняя трапеза перед постом. *{name}* тоже просыпается, ест финики и пьёт молоко. Пророк (мир ему) сказал: «Принимайте сухур, ведь в сухуре — благословение». Сухур даёт силы на весь день. Вместе с семьёй *{name}* читает дуа и радостно встречает новый день.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 34,
+   "position_x": 1395,
+   "position_y": 174,
+   "max_width": 585,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "*{name}* учит правила Рамадана: пост, намаз, чтение Корана и добрые дела — это хорошо. А плохих слов, ссор, лжи и сплетен нужно избегать.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 30,
+   "position_x": 1083,
+   "position_y": 1299,
+   "max_width": 906,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Закят аль-фитр",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 56,
+   "position_x": 80,
+   "position_y": 76,
+   "max_width": 409,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "*{name}* несёт подарок соседской бабушке: муку, масло, рис и финики. «Это вам, бабушка!» Бабушка благодарит и читает дуа. Перед праздником глава семьи даёт закят аль-фитр за каждого члена семьи, даже за самых маленьких. Это помощь нуждающимся, чтобы и они радостно встретили праздник.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 30,
+   "position_x": 80,
+   "position_y": 166,
+   "max_width": 409,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Садака",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 1532,
+   "position_y": 84,
+   "max_width": 453,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "У мечети *{name}* опускает монетку в ящик для садаки. Пророк (мир ему) сказал: «Садака не уменьшает богатства». Даже маленькое доброе дело — садака: улыбнуться, убрать камень с дороги, помочь другу. *{name}* обещает каждый день делать хотя бы одно доброе дело.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 34,
+   "position_x": 1532,
+   "position_y": 182,
+   "max_width": 453,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Месяц Корана",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 1195,
+   "position_y": 589,
+   "max_width": 762,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Рамадан — благословенный месяц, в который был ниспослан Коран. Каждый день *{name}* хоть немного занимается Кораном: учит буквы, запоминает короткие суры. За каждую прочитанную букву записывается награда. *{name}* аккуратно кладёт Коран на подставку и начинает со слов «Бисмиллях».",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 42,
+   "position_x": 1195,
+   "position_y": 687,
+   "max_width": 762,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Готовим ифтар",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 1363,
+   "position_y": 477,
+   "max_width": 618,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Скоро закат. *{name}* помогает маме готовить ифтар: моет овощи, ставит на стол финики и воду. Пророк (мир ему) сказал: «Кто накормит постящегося на ифтаре, получит такую же награду, как и он». Помогать готовить ифтар — тоже большая награда!",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 36,
+   "position_x": 1363,
+   "position_y": 575,
+   "max_width": 618,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Ночь Предопределения «лучше тысячи месяцев». В эту ночь *{name}* читает Коран и просит добра для всех.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 36,
+   "position_x": 874,
+   "position_y": 705,
+   "max_width": 626,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ],
+ [
+  {
+   "content": "Ураза-байрам",
+   "font": "Lobster Two",
+   "font_weight": 700,
+   "font_size": 64,
+   "position_x": 64,
+   "position_y": 477,
+   "max_width": 473,
+   "align": "center",
+   "color": "#7A2E63",
+   "shadow": {
+    "layers": 0
+   },
+   "fit": true
+  },
+  {
+   "content": "Рамадан закончился — сегодня праздник! *{name}* украшает дом звёздочками. Утром совершают праздничный намаз, все поздравляют друг друга словами «С праздником!», навещают родных, а детям дарят подарки. *{name}* обещает сохранить добрые привычки, которым научилась в Рамадан.",
+   "font": "Comfortaa",
+   "font_weight": 600,
+   "font_size": 34,
+   "position_x": 64,
+   "position_y": 575,
+   "max_width": 473,
+   "align": "justify",
+   "line_spacing": 1.0,
+   "color": "#4A2B3A",
+   "shadow": {
+    "layers": 0
+   },
+   "fallback_font": "Rubik",
+   "fallback_weight": 600
+  }
+ ]
+]
