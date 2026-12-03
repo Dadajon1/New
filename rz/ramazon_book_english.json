@@ -53,29 +53,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 128,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 82,
+   "position_y": 100,
+   "max_width": 830,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "One evening *{name}* was gazing at the sky through the window. There it was — a thin new crescent moon! “Mum, look, the crescent!” said *{name}* happily. Mum smiled: “When the crescent appears, the blessed month of Ramadan begins. People fast, pray a lot and are kind to one another.” *{name}* decided to spend this month doing good deeds.",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 52,
-   "position_x": 128,
-   "position_y": 222,
-   "max_width": 754,
+   "font_weight": 700,
+   "font_size": 54,
+   "position_x": 82,
+   "position_y": 198,
+   "max_width": 830,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -87,29 +101,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 100,
+   "max_width": 838,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Before dawn the whole family gathered at the table. This is suhoor, the early meal before the fast. *{name}* woke up too and ate dates and drank milk. The Prophet (peace be upon him) said: “Eat suhoor, for in suhoor there is blessing.” Suhoor gives strength for the whole day. *{name}* made dua with the family and welcomed the new day with joy.",
    "font": "Comfortaa",
-   "font_weight": 600,
+   "font_weight": 700,
    "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 198,
+   "max_width": 838,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -119,16 +147,23 @@
   {
    "content": "*{name}* does more good deeds and keeps away from bad words, quarrels, lies and gossip.",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 30,
-   "position_x": 1123,
-   "position_y": 1319,
-   "max_width": 826,
+   "font_weight": 700,
+   "font_size": 36,
+   "position_x": 1053,
+   "position_y": 1299,
+   "max_width": 918,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -140,29 +175,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 1085,
+   "position_y": 894,
+   "max_width": 894,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "*{name}* brought a gift to the grandmother next door: flour, oil, rice and dates. “This is for you, Granny!” Granny smiled and made dua. Before Eid, the head of each family gives zakat al-fitr for every family member, even the little ones. It helps people in need, so that everyone can enjoy Eid.",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "font_weight": 700,
+   "font_size": 36,
+   "position_x": 1085,
+   "position_y": 992,
+   "max_width": 894,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -174,29 +223,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 100,
+   "max_width": 838,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Near the mosque *{name}* dropped a coin into the sadaqah box. The Prophet (peace be upon him) said: “Charity does not decrease wealth.” Even a small kindness is sadaqah: a smile, moving a stone off the road, helping a friend. *{name}* promised to do one good deed every day.",
    "font": "Comfortaa",
-   "font_weight": 600,
+   "font_weight": 700,
    "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 198,
+   "max_width": 838,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -208,29 +271,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 100,
+   "max_width": 838,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Ramadan is the blessed month in which the Holy Quran was revealed. Every day *{name}* spends a little time with the Quran: learning the letters and memorising short surahs. There is a reward for every letter read. *{name}* sat down politely, placed the Quran on its stand and began with “Bismillah”.",
    "font": "Comfortaa",
-   "font_weight": 600,
+   "font_weight": 700,
    "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 198,
+   "max_width": 838,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -241,30 +318,44 @@
    "content": "Preparing Iftar",
    "font": "Lobster Two",
    "font_weight": 700,
-   "font_size": 64,
-   "position_x": 128,
-   "position_y": 124,
-   "max_width": 754,
+   "font_size": 56,
+   "position_x": 74,
+   "position_y": 92,
+   "max_width": 493,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Sunset is coming soon. *{name}* is helping Mum prepare iftar: washing the vegetables and setting dates and water on the table. The Prophet (peace be upon him) said: “Whoever gives a fasting person food to break the fast will have a reward like theirs.” Helping with iftar is a great reward too!",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 54,
-   "position_x": 128,
-   "position_y": 222,
-   "max_width": 754,
+   "font_weight": 700,
+   "font_size": 48,
+   "position_x": 74,
+   "position_y": 182,
+   "max_width": 493,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -276,29 +367,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 1077,
+   "position_y": 750,
+   "max_width": 902,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Among the last nights of Ramadan is a very special one — Laylat al-Qadr. The Quran says it is “better than a thousand months”. Prayers and good deeds on this night are very precious. With the family, *{name}* read the Quran, remembered Allah and made dua for parents, loved ones and all the children of the world.",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "font_weight": 700,
+   "font_size": 44,
+   "position_x": 1077,
+   "position_y": 848,
+   "max_width": 902,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -309,30 +414,44 @@
    "content": "Eid al-Fitr",
    "font": "Lobster Two",
    "font_weight": 700,
-   "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "font_size": 56,
+   "position_x": 1502,
+   "position_y": 92,
+   "max_width": 485,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Ramadan is over — today is Eid! *{name}* is decorating the house with stars. In the morning there is the Eid prayer, everyone greets each other with “Eid Mubarak!”, relatives are visited and children receive gifts. *{name}* promised to keep the good habits learned in Ramadan.",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "font_weight": 700,
+   "font_size": 48,
+   "position_x": 1502,
+   "position_y": 182,
+   "max_width": 485,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600

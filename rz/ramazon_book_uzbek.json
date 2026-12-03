@@ -53,29 +53,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 128,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 82,
+   "position_y": 100,
+   "max_width": 830,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Bir kuni kechqurun *{name}* deraza oldida osmonga tikilib turardi. Ana, osmonda ingichka oy — hilol ko‘rindi! «Ona, qarang, hilol!» — dedi u quvonib. Onasi jilmaydi: «Hilol ko‘rinsa, muborak Ramazon oyi boshlanadi. Bu oyda odamlar ro‘za tutadi, ko‘p duo qiladi va bir-biriga mehribon bo‘ladi». *{name}* hilolga qarab, bu oyni eng yaxshi amallar bilan o‘tkazishni niyat qildi.",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 52,
-   "position_x": 128,
-   "position_y": 222,
-   "max_width": 754,
+   "font_weight": 700,
+   "font_size": 54,
+   "position_x": 82,
+   "position_y": 198,
+   "max_width": 830,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -87,29 +101,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 100,
+   "max_width": 838,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Tong otmasdan oila dasturxon atrofiga yig‘ildi. Bu — saharlik. *{name}* ham uyg‘onib, xurmo yedi va sut ichdi. Payg‘ambarimiz (s.a.v.): «Saharlik qilinglar, chunki saharlikda baraka bor», — deganlar. Saharlik ro‘zadorga kun bo‘yi kuch beradi. *{name}* oilasi bilan birga duo qildi va yangi kunni xursandchilik bilan kutib oldi.",
    "font": "Comfortaa",
-   "font_weight": 600,
+   "font_weight": 700,
    "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 198,
+   "max_width": 838,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -119,16 +147,23 @@
   {
    "content": "*{name}* yaxshi amallarni ko‘paytiradi, yomon so‘z, janjal, yolg‘on va g‘iybatdan saqlanadi.",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 30,
-   "position_x": 1123,
-   "position_y": 1319,
-   "max_width": 826,
+   "font_weight": 700,
+   "font_size": 34,
+   "position_x": 1053,
+   "position_y": 1299,
+   "max_width": 918,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -140,29 +175,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 1085,
+   "position_y": 894,
+   "max_width": 894,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "*{name}* qo‘shni buvijonga sovg‘a olib bordi: un, yog‘, guruch va xurmo. «Bu sizga, buvijon!» — dedi u. Buvijon duo qildi. Hayitdan oldin oila boshlig‘i har bir oila a’zosi, hatto kichkintoylar uchun ham fitr sadaqasi beradi. Bu sadaqa muhtojlar ham hayitni xursand kutib olishi uchun beriladi.",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "font_weight": 700,
+   "font_size": 38,
+   "position_x": 1085,
+   "position_y": 992,
+   "max_width": 894,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -174,29 +223,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 100,
+   "max_width": 838,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Masjid yonida *{name}* tangasini sadaqa qutisiga soldi. Payg‘ambarimiz (s.a.v.): «Sadaqa molni kamaytirmaydi», — deganlar. Kichkina yaxshilik ham sadaqa: tabassum qilish, yo‘ldagi toshni olib qo‘yish, do‘stga yordam berish. *{name}* har kuni bitta yaxshilik qilishga ahd qildi.",
    "font": "Comfortaa",
-   "font_weight": 600,
+   "font_weight": 700,
    "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 198,
+   "max_width": 838,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -208,29 +271,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 100,
+   "max_width": 838,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Ramazon — Qur’oni karim nozil bo‘lgan muborak oy. *{name}* har kuni ozgina bo‘lsa ham Qur’on bilan vaqt o‘tkazadi: harflarni o‘rganadi, qisqa suralarni yod oladi. Qur’on o‘qiganga har bir harfi uchun savob yoziladi. *{name}* odob bilan o‘tirib, kitobni rahlga qo‘ydi va «Bismillah» deb boshladi.",
    "font": "Comfortaa",
-   "font_weight": 600,
+   "font_weight": 700,
    "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "position_x": 1133,
+   "position_y": 198,
+   "max_width": 838,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -241,30 +318,44 @@
    "content": "Iftorlik tayyorlash",
    "font": "Lobster Two",
    "font_weight": 700,
-   "font_size": 64,
-   "position_x": 128,
-   "position_y": 124,
-   "max_width": 754,
+   "font_size": 56,
+   "position_x": 74,
+   "position_y": 92,
+   "max_width": 493,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Quyosh botishiga oz qoldi. *{name}* onasiga iftorlikka yordam bermoqda: sabzavotlarni yuvdi, dasturxonga xurmo va suv qo‘ydi. Payg‘ambarimiz (s.a.v.): «Kim ro‘zadorga iftorlik qildirsa, unga ham ro‘zadorning savobicha savob beriladi», — deganlar. Iftorlikka yordam berish ham katta savob!",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 54,
-   "position_x": 128,
-   "position_y": 222,
-   "max_width": 754,
+   "font_weight": 700,
+   "font_size": 46,
+   "position_x": 74,
+   "position_y": 182,
+   "max_width": 493,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -276,29 +367,43 @@
    "font": "Lobster Two",
    "font_weight": 700,
    "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "position_x": 1077,
+   "position_y": 750,
+   "max_width": 902,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Ramazonning oxirgi kechalaridan biri — Qadr kechasi. Qur’onda bu kecha «ming oydan yaxshiroq» deyilgan. Shu kechada qilingan duo va savobli amallar juda qadrli. *{name}* oilasi bilan birga Qur’on o‘qidi, zikr aytdi va ota-onasi, yaqinlari va butun dunyodagi bolalar uchun yaxshilik so‘rab duo qildi.",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "font_weight": 700,
+   "font_size": 46,
+   "position_x": 1077,
+   "position_y": 848,
+   "max_width": 902,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
@@ -309,30 +414,44 @@
    "content": "Ramazon hayiti",
    "font": "Lobster Two",
    "font_weight": 700,
-   "font_size": 64,
-   "position_x": 1171,
-   "position_y": 124,
-   "max_width": 754,
+   "font_size": 56,
+   "position_x": 1502,
+   "position_y": 92,
+   "max_width": 485,
    "align": "center",
-   "color": "#7A2E63",
+   "color": "#FFE9A8",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fit": true
   },
   {
    "content": "Ramazon tugadi — bugun bayram! *{name}* uyni yulduzchalar bilan bezamoqda. Hayit kuni ertalab hayit namozi o‘qiladi, hamma bir-birini «Hayitingiz muborak!» deb tabriklaydi, qarindoshlar ziyorat qilinadi, bolalarga hayitlik beriladi. *{name}* Ramazonda o‘rgangan yaxshi odatlarini davom ettirishga va’da berdi.",
    "font": "Comfortaa",
-   "font_weight": 600,
-   "font_size": 54,
-   "position_x": 1171,
-   "position_y": 222,
-   "max_width": 754,
+   "font_weight": 700,
+   "font_size": 44,
+   "position_x": 1502,
+   "position_y": 182,
+   "max_width": 485,
    "align": "justify",
    "line_spacing": 1.0,
-   "color": "#4A2B3A",
+   "color": "#FFFFFF",
    "shadow": {
-    "layers": 0
+    "mode": "glow",
+    "color": "#2E0E26",
+    "opacity": 250,
+    "layers": 4,
+    "offset": [
+     5,
+     5
+    ]
    },
    "fallback_font": "Rubik",
    "fallback_weight": 600
